@@ -434,6 +434,7 @@
 - [R Books](https://github.com/RomanTsegelskyi/rbooks#readme)
 - [Mind Expanding Books](https://github.com/hackerkid/Mind-Expanding-Books#readme)
 - [Book Authoring](https://github.com/TalAter/awesome-book-authoring#readme)
+- [KDP AI Tools](https://github.com/grades2018/awesome-kdp-ai-tools#readme) - AI tools for drafting, editing, and publishing books on Amazon KDP.
 - [Elixir Books](https://github.com/sger/ElixirBooks#readme)
 
 ## Editors
