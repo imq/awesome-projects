@@ -779,6 +779,7 @@
   * [RoboMiri.com](https://robomiri.com/) - RoboMiri is a stable uptime monitor that offer a wide range of monitors: cronjob, keyword, website, port, ping. 25 uptime checks with a 3 minutes interval checks for free. Alerts via Phone Call, SMS, Email and Web Hook.
   * [Better Stack](https://betterstack.com/better-uptime) - Uptime monitoring, incident management, on-call scheduling/alerting and status pages in a single product. 10 monitors with 3 min check frequency and status pages are included on the free plan.
   * [Pulsetic](https://pulsetic.com) - 10 monitors, 6 Months Historical Uptime/Logs, unlimited status pages and custom domains included! For unlimited time and unlimited email alerts for free. No credit card required.
+  * [12happy](https://www.12hpy.com/?utm_source=imq-awesome-projects&utm_medium=github-list) - Uptime monitoring for websites, APIs and servers, with public status pages. 50 monitors checked every 5 minutes and 1 status page are included on the free plan. No credit card required.
 
 **[⬆️ Back to Top](#table-of-contents)**
 
