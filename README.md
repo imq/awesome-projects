@@ -471,6 +471,7 @@
 - [Games of Coding](https://github.com/michelpereira/awesome-games-of-coding#readme) - Learn a programming language by making games.
 - [Esports](https://github.com/strift/awesome-esports#readme) - Video games played as a sport.
 - [Learn Gamedev](https://github.com/notpresident35/awesome-learn-gamedev#readme) - The craft of video game creation.
+- [Warship Workshop](https://antgames.ai/play/warship-workshop/) - Free browser and Android 3D modular spaceship builder and ranked 1,000-place auto-battler with 289 parts and 30 hulls built in Three.js WebGL2.
 
 ## Development Environment
 
