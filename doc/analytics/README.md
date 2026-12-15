@@ -551,6 +551,7 @@ If you need an app for **menstrual cycle tracking** please don't use any apps li
 - <img width="16" src="misc/android.png"> [Drip](https://bloodyhealth.gitlab.io/) - Menstrual cycle and fertility tracking. Everything you enter stays on your device.
 - <img width="16" src="misc/android.png"> [log28](https://github.com/wildeyedskies/log28) - a (very) simple no-frills period tracker for Android.
 - <img width="16" src="misc/android.png"> [OpenTracks](https://github.com/OpenTracksApp/OpenTracks) - OpenTracks is a sport tracking application that completely respects your privacy.
+- [Health Vietnam](https://healthvietnam.com/en/tools) - Browser-private clinical and nutrition calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c, lipids) paired with an open CC BY 4.0 multilingual reference library, 5 SKILL.md agent skills, and a zero-auth Remote MCP server. ([Source](https://github.com/healthvietnam/healthvietnam.com))
 
 ## Fonts
 <img width="16" src="misc/forbidden.png"> </img> **Avoid**
