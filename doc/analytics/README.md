@@ -999,6 +999,8 @@ These tools are useful when sharing secrets, code snippets or any other kind of 
     - [Samourai Wallet](https://www.samouraiwallet.com/) - An open source, privacy-focused Bitcoin wallet available on Android. 
     - [Sparrow Wallet](https://www.sparrowwallet.com/) - An open source, cross-platform desktop wallet that gives you many of the privacy-preserving spending tools available in Samourai Wallet.
     - [Wasabi Wallet](https://www.wasabiwallet.io/) - An open source, non-custodial, privacy-focused Bitcoin wallet available on Desktop.
+- [Nano](https://nano.org) - Feeless payments, but like Bitcoin it is not anonymous: every account balance and transfer is public on its ledger and can be followed in a block explorer such as [Nanexplorer](https://nanexplorer.com).
+    - [Nault](https://github.com/Nault/Nault) - An open source, non-custodial Nano wallet for desktop and the web.
 
 ## Personal Finances
 ### FIAT
