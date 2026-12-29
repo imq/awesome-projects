@@ -622,6 +622,7 @@ _See also: [IT Asset Management]([Ralph](#it-asset-management))_
 
 *Log management tools: collect, parse, visualize ...*
 
+- [datapuppy](https://github.com/mdijkstra-oss/datapuppy) - Datadog-style log explorer that runs in a terminal. Searches JSON logs from files or pipes live, with autocomplete, charts and tabs. ([Source Code](https://github.com/mdijkstra-oss/datapuppy)) `MIT` `Go`
 - [Elasticsearch](https://www.elastic.co/) - A Lucene Based Document store mainly used for log indexing, storage and analysis.
 - [Fluentd](http://www.fluentd.org/) - Log Collector and Shipper.
 - [Flume](https://flume.apache.org/) - Distributed log collection and aggregation system.
